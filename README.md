@@ -8,16 +8,17 @@ This git repo was created for the sole intention of being able to port my own pe
 
 | directory | program |
 | --- | --- |
-| 'browser_stuff/librewolf/' | stuff for my main browser, [librewolf](https://librewolf.net) |
-| 'browser_stuff/qutebrowser/' | stuff for secondary browser, [qutebrowser](https://qutebrowser.org) |
-| 'fetchit/' | [fetchit](https://codeberg.org/nzuum/fetchit) (fetching program) |
-| 'fsel/' | [fsel](https://github.com/Myojufull/fsel) (app launcher) |
-| 'kwsh/' | [kwsh](https://github.com/nszmak35/kwsh) (shell) |
-| 'mako/' | [mako](https://github.com/emersion/mako) (notifications) |
-| 'progressive/' | [progressive](https://github.com/nszmak35/progressive) (compositor) |
-| 'vis/' | [vis](https://github.com/martanne/vis) (text editor) |
-| 'wate/' | [wate](https://github.com/nszmak35/wate) (terminal) |
-| 'waybar/' | [waybar](https://github.com/Alexays/Waybar) (status bar) | 
-| 'bordeaux.md' | color scheme |
+| `browser_stuff/librewolf/` | stuff for my main browser, [librewolf](https://librewolf.net) |
+| `browser_stuff/qutebrowser/` | stuff for secondary browser, [qutebrowser](https://qutebrowser.org) |
+| `fetchit/` | [fetchit](https://codeberg.org/nzuum/fetchit) (fetching program) |
+| `fsel/` | [fsel](https://github.com/Myojufull/fsel) (app launcher) |
+| `kwsh/` | [kwsh](https://github.com/nszmak35/kwsh) (shell) |
+| `mako/` | [mako](https://github.com/emersion/mako) (notifications) |
+| `progressive/` | [progressive](https://github.com/nszmak35/progressive) (compositor) |
+| `vis/` | [vis](https://github.com/martanne/vis) (text editor) |
+| `wate/` | [wate](https://github.com/nszmak35/wate) (terminal) |
+| `waybar/` | [waybar](https://github.com/Alexays/Waybar) (status bar) | 
+| `bordeaux.md` | complete color scheme |
 
-<small>how do i exit vim ?</small>
+
+how do i exit vim ?
