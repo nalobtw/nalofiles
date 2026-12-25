@@ -1,0 +1,164 @@
+@-moz-document url-prefix("about:") {
+	body {
+		background-color: #180507 !important;
+		color: #B08D8B !important;
+	}
+
+	* {
+		border-radius: 0px !important;
+	}
+
+	button:hover, .button:hover {
+		background-color: #59393B !important;
+		color: #D6C0B5 !important;
+	}
+
+	* {
+		--text-color:							#B08D8B !important;
+		--color-accent-primary:					light-dark(#B08D8B55, #B08D8B) !important;
+		--color-accent-secondary:				light-dark(#D6C0B555, #D6C0B5) !important;
+	}
+
+	* {
+		--color-blue-0:  #6D7F9A !important;
+		--color-blue-10: #6D7F9A !important;
+		--color-blue-20: #6D7F9A !important;
+		--color-blue-30: #6D7F9A !important;
+		--color-blue-40: #6D7F9A !important;
+		--color-blue-50: #6D7F9A !important;
+		--color-blue-60: #6D7F9A !important;
+		--color-blue-70: #6D7F9A !important;
+		--color-blue-80: #6D7F9A !important;
+		--color-blue-90: #6D7F9A !important;
+		--color-cyan-0:  #6E9490 !important;
+		--color-cyan-10: #6E9490 !important;
+		--color-cyan-20: #6E9490 !important;
+		--color-cyan-30: #6E9490 !important;
+		--color-cyan-40: #6E9490 !important;
+		--color-cyan-50: #6E9490 !important;
+		--color-cyan-60: #6E9490 !important;
+		--color-cyan-70: #6E9490 !important;
+		--color-cyan-80: #6E9490 !important;
+		--color-cyan-90: #6E9490 !important;
+		--color-gray-0:  #D6C0B5 !important;
+		--color-gray-05: #D6C0B5 !important;
+		--color-gray-10: #B08D8B !important;
+		--color-gray-15: #B08D8B !important;
+		--color-gray-20: #59393B !important;
+		--color-gray-25: #59393B !important;
+		--color-gray-30: #59393B !important;
+		--color-gray-35: #59393B !important;
+		--color-gray-40: #59393B !important;
+		--color-gray-45: #59393B !important;
+		--color-gray-50: #59393B !important;
+		--color-gray-55: #241014 !important;
+		--color-gray-60: #241014 !important;
+		--color-gray-65: #241014 !important;
+		--color-gray-70: #241014 !important;
+		--color-gray-75: #1D090A !important;
+		--color-gray-80: #1D090A !important;
+		--color-gray-85: #180507 !important;
+		--color-gray-90: #0E0202 !important;
+		--color-green-0:  #7F8F6E !important;
+		--color-green-10: #7F8F6E !important;
+		--color-green-20: #7F8F6E !important;
+		--color-green-30: #7F8F6E !important;
+		--color-green-40: #7F8F6E !important;
+		--color-green-50: #7F8F6E !important;
+		--color-green-60: #7F8F6E !important;
+		--color-green-70: #7F8F6E !important;
+		--color-green-80: #7F8F6E !important;
+		--color-green-90: #7F8F6E !important;
+		--color-orange-0:  #B89A62 !important;
+		--color-orange-10: #B89A62 !important;
+		--color-orange-20: #B89A62 !important;
+		--color-orange-30: #B89A62 !important;
+		--color-orange-40: #B89A62 !important;
+		--color-orange-50: #B89A62 !important;
+		--color-orange-60: #B89A62 !important;
+		--color-orange-70: #B89A62 !important;
+		--color-orange-80: #B89A62 !important;
+		--color-orange-90: #B89A62 !important;
+		--color-pink-0:  #A0678A !important;
+		--color-pink-10: #A0678A !important;
+		--color-pink-20: #A0678A !important;
+		--color-pink-30: #A0678A !important;
+		--color-pink-40: #A0678A !important;
+		--color-pink-50: #A0678A !important;
+		--color-pink-60: #A0678A !important;
+		--color-pink-70: #A0678A !important;
+		--color-pink-80: #A0678A !important;
+		--color-pink-90: #A0678A !important;
+		--color-purple-0:  #BD86A8 !important;
+		--color-purple-10: #BD86A8 !important;
+		--color-purple-20: #BD86A8 !important;
+		--color-purple-30: #BD86A8 !important;
+		--color-purple-40: #BD86A8 !important;
+		--color-purple-50: #BD86A8 !important;
+		--color-purple-60: #BD86A8 !important;
+		--color-purple-70: #BD86A8 !important;
+		--color-purple-80: #BD86A8 !important;
+		--color-purple-90: #BD86A8 !important;
+		--color-red-0:  #B0585C !important;
+		--color-red-10: #B0585C !important;
+		--color-red-20: #B0585C !important;
+		--color-red-30: #B0585C !important;
+		--color-red-40: #B0585C !important;
+		--color-red-50: #B0585C !important;
+		--color-red-60: #B0585C !important;
+		--color-red-70: #B0585C !important;
+		--color-red-80: #B0585C !important;
+		--color-red-90: #B0585C !important;
+		--color-violet-0:  #BD86A8 !important;
+		--color-violet-10: #BD86A8 !important;
+		--color-violet-20: #BD86A8 !important;
+		--color-violet-30: #BD86A8 !important;
+		--color-violet-40: #BD86A8 !important;
+		--color-violet-50: #BD86A8 !important;
+		--color-violet-60: #BD86A8 !important;
+		--color-violet-70: #BD86A8 !important;
+		--color-violet-80: #BD86A8 !important;
+		--color-violet-90: #BD86A8 !important;
+		--color-violet-desaturated-0:  #A0678A !important;
+		--color-violet-desaturated-10: #A0678A !important;
+		--color-violet-desaturated-20: #A0678A !important;
+		--color-violet-desaturated-30: #A0678A !important;
+		--color-violet-desaturated-40: #A0678A !important;
+		--color-violet-desaturated-50: #A0678A !important;
+		--color-violet-desaturated-60: #A0678A !important;
+		--color-violet-desaturated-70: #A0678A !important;
+		--color-violet-desaturated-80: #A0678A !important;
+		--color-violet-desaturated-90: #A0678A !important;
+		--color-yellow-0:  #B89A62 !important;
+		--color-yellow-10: #B89A62 !important;
+		--color-yellow-20: #B89A62 !important;
+		--color-yellow-30: #B89A62 !important;
+		--color-yellow-40: #B89A62 !important;
+		--color-yellow-50: #B89A62 !important;
+		--color-yellow-60: #B89A62 !important;
+		--color-yellow-70: #B89A62 !important;
+		--color-yellow-80: #B89A62 !important;
+		--color-yellow-90: #B89A62 !important;
+	}
+
+	* {
+		--background-color-box:					#241014 !important;
+		--background-color-box-info:			#241014 !important;
+		--background-color-information:		    #241014 !important;
+		--background-color-canvas:				#180507 !important;
+		--border-color:							#B08D8B !important;
+		--border-color-deemphasized:			#59393B !important;
+		--button-background-color-muted:		#241014 !important;
+		--button-text-color-ghost-disabled:		#59393B !important;
+		--button-border:						2px solid var(--border-color) !important;
+		--table-row-background-color-alternate:	#241014 !important;
+		--text-color-accent-primary-selected:	#180507 !important;
+	}
+
+	* {
+		--table-background-color:			var(--background-color-box) !important;
+		--table-border-color:				var(--border-color) !important;
+		--table-header-background-color:	var(--color-accent-primary) !important;
+		--table-row-background-color:		var(--background-color-canvas) !important;
+	}
+}

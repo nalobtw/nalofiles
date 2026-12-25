@@ -1,0 +1,33 @@
+# Default values
+highlight_color = "#B0585C"       # Color for selected items and cursor
+cursor = "█"                      # Character displayed in the search field
+terminal_launcher = "wate"        # Terminal used to launch terminal-based applications
+hard_stop = false                 # Allows navigation to wrap around at the ends 
+
+# UI Customization
+rounded_borders = false           # Disables the rounding of borders
+
+# Border colors (individual colors for each panel)
+main_border_color = "#59393B"     # Border color for the main info panel (top)
+apps_border_color = "#59393B"     # Border color for the apps list panel (middle)
+input_border_color = "#59393B"    # Border color for the input panel (bottom)
+
+# Text colors (non-highlighted text in each panel)
+main_text_color = "#59393B"       # Text color for the main info panel
+apps_text_color = "#B08D8B"       # Text color for the apps list
+input_text_color = "#B08D8B"      # Text color for the input field
+
+# Fancy Mode - Show selected app info in panel titles
+fancy_mode = true                 # When true: "Apps" becomes selected app name, "Gyr" becomes app description
+
+# Header title color (for panel border titles)
+header_title_color = "#B0585C"    # Color for all panel header titles
+
+# Layout configuration (percentages and sizes)
+title_panel_height_percent = 24   # Height of top panel as percentage (10-70%)
+input_panel_height = 3            # Height of input panel in lines (1-10)
+# Note: Apps panel gets the remaining space automatically
+
+[app_launcher]
+filter_actions = true             # Hides application-specific actions (e.g. New Window)
+icon_mode = "none"                # Disables all application icons and previews 

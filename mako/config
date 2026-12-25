@@ -1,0 +1,25 @@
+# Appearance
+font=Gallant Raster Term 14
+width=360
+height=120
+anchor=top-left
+margin=6
+padding=12
+border-size=3
+background-color=#0E0202
+text-color=#B08D8B
+border-color=#59393B
+progress-color=over #B0585C
+max-icon-size=48
+
+# Notification limits
+max-visible=6
+max-history=24
+
+# Urgency colors
+[urgency=low]
+border-color=#B08D8B
+
+[urgency=critical]
+border-color=#B0585C
+progress-color=over #B0585C

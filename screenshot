@@ -1,0 +1,6 @@
+#!/bin/sh
+
+selection=$(slurp -b '#0E020250' -c '#B08D8B' -w 3 -s '#00000000') || exit 0
+output="$HOME/Pictures/$(date '+%Y-%m-%d_%H:%M:%S').png"
+
+grim -g "$selection" "$output" && wl-copy --type image/png < "$output"

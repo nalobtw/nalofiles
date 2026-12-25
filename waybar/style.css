@@ -1,0 +1,56 @@
+* {
+  min-width: 0;
+  min-height: 0;
+  font-family: "Gallant Raster Term";
+  font-size: 16px;
+  border: none;
+  border-radius: 0;
+}
+
+window#waybar {
+  background-color: #0E0202;
+  border: 1px solid #B08D8B;
+  color: #B08D8B;
+}
+
+#custom-separator {
+  border-left: 1px solid #B08D8B;
+  margin-left: 8px;
+}
+
+#custom-tray-toggle,
+#tray {
+  padding-left: 8px;
+}
+
+#custom-tray-toggle {
+  font-size: 20px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray >.needs-attention {
+  -gtk-icon-effect: highlight;
+}
+
+#workspaces button {
+  color: #B08D8B;
+}
+
+#workspaces button.active {
+  background-color: #B08D8B;
+  color: #0E0202;
+  border-bottom: 3px solid #0E0202;
+}
+
+#workspaces button:hover {
+  background: #59393B;
+  color: #D6C0B5;
+}
+
+#clock {
+  padding-right: 8px; 
+  font-weight: bold; 
+}

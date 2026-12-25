@@ -1,0 +1,82 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 36,
+  "spacing": 0,
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "margin-left": 0,
+  "margin-right": 1200,
+  "modules-left": [
+    "group/tray-drawer",
+    "custom/separator",
+    "ext/workspaces"
+  ],
+  "modules-right": [
+    "custom/separator", "wireplumber",
+    "custom/separator", "backlight",
+    "custom/separator", "battery",
+    "custom/separator", "clock"
+  ],
+
+  "custom/separator": {
+    "format": " ",
+    "tooltip": false
+  },
+  
+  "group/tray-drawer": {
+    "orientation": "horizontal",
+    "drawer": { "transition-duration": 300, "click-to-reveal": true },
+    "modules": ["custom/tray-toggle", "tray"]
+  },
+  
+  "custom/tray-toggle": {
+    "format": "",
+    "tooltip": false
+  },
+  
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8,
+    "show-passive-items": true
+  },
+  
+  "ext/workspaces": {
+    "all-outputs": true,
+    "on-click": "activate",
+    "format": "{icon}",
+    "format-icons": {
+      "1": "I",
+      "2": "II",
+      "3": "III",
+      "4": "IV",
+      "5": "V",
+      "6": "VI"
+    },
+  },
+  
+  "wireplumber": {
+    "format": "<span foreground='#59393B'>vol</span> <span foreground='#B08D8B'>{volume}</span>",
+    "format-muted": "<span foreground='#59393B'>MUTED</span>",
+    "scroll-step": 5,
+    "on-click": "wate -t audio pipemixer",
+    "tooltip": false
+  },
+  
+  "backlight": {
+    "format": "<span foreground='#59393B'>bri</span> <span foreground='#B08D8B'>{percent}</span>",
+    "scroll-step": 5,
+    "tooltip": false
+  },
+  
+  "battery": {
+    "format": "<span foreground='#59393B'>bat</span> <span foreground='#B08D8B'>{capacity}</span>",
+    "tooltip": true,
+    "tooltip-format": "{timeTo}"
+  },
+  
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip": false
+  }
+}
