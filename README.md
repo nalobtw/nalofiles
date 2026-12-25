@@ -20,5 +20,4 @@ This git repo was created for the sole intention of being able to port my own pe
 | `waybar/` | [waybar](https://github.com/Alexays/Waybar) (status bar) | 
 | `bordeaux.md` | complete color scheme |
 
-
 how do i exit vim ?
