@@ -19,5 +19,8 @@ This git repo was created for the sole intention of being able to port my own pe
 | `wate/` | [wate](https://github.com/nszmak35/wate) (terminal) |
 | `waybar/` | [waybar](https://github.com/Alexays/Waybar) (status bar) | 
 | `bordeaux.md` | complete color scheme |
+| `screenshot` | custom screenshot script |
+| `sea.png` | wallpaper |
+
 
 how do i exit vim ?
