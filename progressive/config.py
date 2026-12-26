@@ -172,7 +172,7 @@ class Orbital:
 
 # commands started with the compositor.
 autostart = [
-    "pipewire",                          # automatically starts pipewire-pulse & wireplumber with it
+    "pipewire",                          # automatically starts pipewire-pulse & wireplumber with it, so please configure all three accordingly
     "mako",
     "/usr/libexec/xdg-desktop-portal-wlr",
     "/usr/libexec/xdg-desktop-portal",
